@@ -1,0 +1,50 @@
+Features (all count only earlier events unless 'current event included'):
+f.agents_90m: number of different agent_id among MFS_CASHOUT events with the same account_id, in the last 90 minutes, current event included
+f.bills_20m: number of BILL_PAY events with the same account_id, in the last 20 minutes
+f.card_30m: number of CARD_TXN events with the same card_id, in the last 30 minutes
+f.card_cnt_5m: number of CARD_TXN events with the same card_id, in the last 5 minutes
+f.card_count_10m: number of CARD_TXN events with the same card_id, in the last 10 minutes
+f.card_txn_15m: number of CARD_TXN events with the same card_id, in the last 15 minutes
+f.card_max_120m: largest amount among CARD_TXN events with the same card_id, in the last 120 minutes, current event included
+f.card_max_30m: largest amount among CARD_TXN events with the same card_id, in the last 30 minutes
+f.cash_count_60m: number of MFS_CASHOUT events with the same customer.id, in the last 60 minutes
+f.cash_max_45m: largest amount among MFS_CASHOUT events with the same account_id, in the last 45 minutes
+f.cashouts_10m: number of MFS_CASHOUT events with the same account_id, in the last 10 minutes
+f.cp_senders_30m: number of different account_id among TRANSFER events with the same counterparty.account_id, in the last 30 minutes, current event included
+f.cust_amt_60m: sum of amount over TRANSFER/LOGIN events with the same customer.id, in the last 60 minutes
+f.dev_big_60m: number of TRANSFER/MFS_CASHOUT events with the same device_id with amount >= 10000, in the last 60 minutes
+f.dev_fail_30m: number of LOGIN events with the same device_id where success=false, in the last 30 minutes
+f.dev_people_60m: number of different customer.id among LOGIN/TRANSFER events with the same device_id, in the last 60 minutes
+f.devices_60m: number of different device_id among LOGIN events with the same customer.id, in the last 60 minutes
+f.failed_25m: number of LOGIN events with the same customer.id where success=false, in the last 25 minutes
+f.last_memo: the memo of the latest of TRANSFER events with the same account_id
+f.last_out_memo: the memo of the latest of TRANSFER/MFS_CASHOUT events with the same account_id
+f.last_reset_method: the method of the latest of PASSWORD_RESET events with the same customer.id
+f.mins_since_device_change: whole minutes since the latest of DEVICE_CHANGE events with the same customer.id
+f.mins_since_fail: whole minutes since the latest of LOGIN events with the same customer.id where success=false
+f.mins_since_login: whole minutes since the latest of LOGIN events with the same customer.id where success=true
+f.mins_since_out: whole minutes since the latest of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id
+f.mins_since_reset: whole minutes since the latest of PASSWORD_RESET events with the same customer.id
+f.mins_since_sim_swap: whole minutes since the latest of SIM_SWAP events with the same customer.id
+f.new_device: the new_device_id of the latest of DEVICE_CHANGE events with the same customer.id
+f.out_cnt_60m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 60 minutes
+f.out_new_sum_90m: sum of amount over TRANSFER events with the same account_id to a never-paid payee, in the last 90 minutes
+f.out_sum_30m_inc: sum of amount over TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 30 minutes, current event included
+f.payers_60m: number of different account_id among TRANSFER events with the same counterparty.account_id, in the last 60 minutes
+f.senders_15m: number of different account_id among TRANSFER events with the same counterparty.account_id, in the last 15 minutes, current event included
+f.senders_to_cp_60m: number of different account_id among TRANSFER events with the same counterparty.account_id, in the last 60 minutes, current event included
+f.small_card_10m: number of CARD_TXN events with the same card_id with amount <= 100, in the last 10 minutes
+f.tr_max_60m: largest amount among TRANSFER events with the same account_id, in the last 60 minutes
+f.failed_logins_20m: number of LOGIN events with the same customer.id where success=false, in the last 20 minutes
+f.failed_logins_30m: number of LOGIN events with the same customer.id where success=false, in the last 30 minutes
+f.failed_logins_45m: number of LOGIN events with the same customer.id where success=false, in the last 45 minutes
+f.failed_logins_60m: number of LOGIN events with the same customer.id where success=false, in the last 60 minutes
+f.out_count_10m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 10 minutes
+f.out_count_15m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 15 minutes
+f.out_count_20m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 20 minutes
+f.out_count_25m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 25 minutes
+f.out_count_30m: number of TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 30 minutes
+f.out_sum_15m: sum of amount over TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 15 minutes
+f.out_sum_30m: sum of amount over TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 30 minutes
+f.out_sum_60m: sum of amount over TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 60 minutes
+f.out_sum_90m: sum of amount over TRANSFER/MFS_CASHOUT/CARD_TXN/BILL_PAY events with the same account_id, in the last 90 minutes
